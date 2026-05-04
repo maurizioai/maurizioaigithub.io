@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Maurizio Delcarro – Data Center Infrastructure Expert</title>
+  <meta name="description" content="40 anni di esperienza in infrastrutture critiche, UPS e power quality. Progettazione e consulenza per Data Center ad alta affidabilità.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', system-ui, sans-serif; }
+    html { scroll-behavior: smooth; font-size: 18px; }
+    body { font-size: 1rem; line-height: 1.6; }
+    @keyframes floatGlow {
+      0% { transform: translate(-50%, -50%) scale(1); opacity: 0.4; }
+      50% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.6; }
+      100% { transform: translate(-50%, -50%) scale(1); opacity: 0.4; }
+    }
+    .glow-animate { animation: floatGlow 12s ease-in-out infinite; }
+    .reveal { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .sticky-nav { backdrop-filter: blur(12px); background-color: rgba(0, 0, 0, 0.6); transition: all 0.3s; }
+    .sticky-nav a { font-size: 1rem; font-weight: 500; }
+    h2 { font-size: 2.2rem !important; }
+    h3 { font-size: 1.5rem !important; }
+    @media (max-width: 768px) { html { font-size: 16px; } h2 { font-size: 1.8rem !important; } }
+  </style>
+</head>
+<body class="text-white">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Maurizio Delcarro",
+      "jobTitle": "Data Center Infrastructure Expert",
+      "worksFor": "Schneider Electric Legacy",
+      "knowsAbout": ["UPS", "Power Quality", "EMEA Service Management", "Commissioning", "Resilienza"]
+    }
+  </script>
+
+  <nav class="sticky top-0 z-50 w-full py-3 px-4 md:px-8 sticky-nav border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-center gap-3 md:gap-6 text-sm md:text-base font-medium">
+      <a href="#hero" class="hover:text-blue-400 transition px-2 py-1">Home</a>
+      <a href="#bento" class="hover:text-green-400 transition px-2 py-1">Competenze</a>
+      <a href="#expert" class="hover:text-blue-400 transition px-2 py-1">Expertise</a>
+      <a href="#customer" class="hover:text-green-400 transition px-2 py-1">Customer Focus</a>
+      <a href="#delivery" class="hover:text-blue-400 transition px-2 py-1">Delivery</a>
+      <a href="#commissioning" class="hover:text-green-400 transition px-2 py-1">Commissioning</a>
+      <a href="#timeline" class="hover:text-blue-400 transition px-2 py-1">Timeline</a>
+      <a href="#certificazioni" class="hover:text-green-400 transition px-2 py-1">Certificazioni</a>
+      <a href="#testimonial" class="hover:text-blue-400 transition px-2 py-1">Testimonianza</a>
+      <a href="#contatti" class="hover:text-green-400 transition px-2 py-1">Contatti</a>
+    </div>
+  </nav>
+
+  <!-- HERO (blu) -->
+  <section id="hero" class="relative h-screen flex flex-col justify-center items-center text-center px-6 overflow-hidden bg-gradient-to-br from-blue-950 via-blue-900 to-indigo-950">
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] md:w-[700px] md:h-[700px] bg-gradient-to-r from-blue-500 via-cyan-400 to-indigo-600 rounded-full blur-3xl glow-animate pointer-events-none"></div>
+    <div class="relative z-10 max-w-4xl">
+      <svg class="w-16 h-16 mx-auto mb-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+      </svg>
+      <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">40 Anni di Energia, un Futuro di Soluzioni</h1>
+      <p class="text-xl md:text-2xl text-gray-200 max-w-3xl mx-auto leading-relaxed">Progetto e sviluppo infrastrutture critiche dove la continuità operativa non è un obiettivo, ma una condizione di partenza. Dall'elettronica di potenza alla gestione di ecosistemi complessi EMEA, trasformo l'esperienza in affidabilità concreta, riducendo il rischio operativo e aumentando la resilienza dei Data Center.</p>
+      <div class="mt-10"><a href="#contatti" class="inline-block px-8 py-3 text-lg bg-green-600/80 hover:bg-green-700 rounded-full backdrop-blur-sm transition-all font-semibold shadow-lg">Contattami →</a></div>
+    </div>
+  </section>
+
+  <!-- BENTO GRID (verde) -->
+  <section id="bento" class="py-20 px-6 md:px-12 bg-gradient-to-br from-green-950 via-emerald-900 to-green-950">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-black/40 backdrop-blur-sm border border-green-500/30 rounded-2xl p-6 hover:scale-105 transition-all duration-300 shadow-xl">
+          <svg class="w-10 h-10 text-green-300 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+          <h2 class="text-2xl font-semibold mb-4 text-green-300">La Visione</h2>
+          <p class="leading-relaxed text-gray-200 text-lg">La resilienza non è una caratteristica aggiuntiva, ma una scelta progettuale. Ogni infrastruttura deve essere pensata per evolvere: più affidabile nel tempo, più modulare nell'espansione, più prevedibile nella gestione del rischio. Ho guidato organizzazioni e progetti internazionali con questa logica, gestendo oltre <strong class="text-green-200">30M$ di fatturato</strong> e costruendo modelli operativi orientati alla continuità.</p>
+        </div>
+        <div class="bg-black/40 backdrop-blur-sm border border-emerald-500/30 rounded-2xl p-6 hover:scale-105 transition-all duration-300 shadow-xl">
+          <svg class="w-10 h-10 text-emerald-300 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+          <h2 class="text-2xl font-semibold mb-4 text-emerald-300">La Tecnica</h2>
+          <p class="leading-relaxed text-gray-200 text-lg">L'affidabilità nasce dalla comprensione profonda dei sistemi. Dalla mia esperienza sui gruppi statici di continuità di grande potenza, ho sviluppato una visione che unisce dettaglio tecnico e impatto sistemico. Gli UPS non sono dispositivi isolati, ma nodi strategici nella qualità dell'energia, nella stabilità delle infrastrutture e nella protezione dei processi critici.</p>
+        </div>
+        <div class="bg-black/40 backdrop-blur-sm border border-green-500/30 rounded-2xl p-6 hover:scale-105 transition-all duration-300 shadow-xl">
+          <svg class="w-10 h-10 text-green-300 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15.59 5.37c.38.39.38 1.02 0 1.41l-8.18 8.18a1.5 1.5 0 01-2.12 0L4.5 13.5m6.5-6.5l6.5 6.5" /><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m0 12v3M3 12h3m12 0h3M5.636 5.636l2.121 2.121m8.486 8.486l-2.121-2.121" /></svg>
+          <h2 class="text-2xl font-semibold mb-4 text-green-300">L'Innovazione</h2>
+          <p class="leading-relaxed text-gray-200 text-lg">Innovare significa eliminare l'incertezza prima che diventi problema. Attraverso soluzioni integrate e approcci sistemici, ho contribuito a trasformare l'uso degli UPS in strumenti attivi di prevenzione. Le memorie tecniche <strong>AEEI</strong> rappresentano un punto di partenza: l'obiettivo reale è rendere ogni sistema più prevedibile, controllabile e resiliente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERT KNOWLEDGE (blu) -->
+  <section id="expert" class="py-20 px-6 md:px-12 bg-gradient-to-br from-blue-950 via-indigo-900 to-blue-950">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 text-center text-blue-300">Expert Knowledge</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-black/40 border border-blue-500/20 hover:border-blue-400 rounded-xl p-6 transition-all backdrop-blur-sm">
+          <svg class="w-10 h-10 text-blue-300 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          <h3 class="font-semibold text-blue-300 text-xl mb-3">🔹 Come l'innovazione protegge la continuità operativa?</h3>
+          <p class="text-gray-200 leading-relaxed text-lg">La continuità operativa non si protegge reagendo ai guasti, ma progettando sistemi che li rendono improbabili. L'innovazione introduce ridondanza intelligente, monitoraggio continuo e capacità predittive che riducono drasticamente il rischio di interruzione.</p>
+        </div>
+        <div class="bg-black/40 border border-indigo-500/20 hover:border-indigo-400 rounded-xl p-6 transition-all backdrop-blur-sm">
+          <svg class="w-10 h-10 text-indigo-300 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5.25 14.25h13.5M5.25 9.75h13.5M12 3v3m0 12v3M3 12h3m12 0h3M5.636 5.636l2.121 2.121m8.486 8.486l-2.121-2.121" /></svg>
+          <h3 class="font-semibold text-indigo-300 text-xl mb-3">🔹 Qual è oggi il vero ruolo degli UPS?</h3>
+          <p class="text-gray-200 leading-relaxed text-lg">Gli UPS non sono più una semplice protezione di emergenza. Sono elementi attivi nella gestione della qualità dell'energia, nella stabilizzazione delle infrastrutture e nella continuità dei processi. Un UPS ben integrato riduce il rischio sistemico dell'intero Data Center.</p>
+        </div>
+        <div class="bg-black/40 border border-cyan-500/20 hover:border-cyan-400 rounded-xl p-6 transition-all backdrop-blur-sm">
+          <svg class="w-10 h-10 text-cyan-300 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-2.015 4.5-4.5S14.485 12 12 12s-4.5 2.015-4.5 4.5S9.515 21 12 21z" /><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m6.364 2.636l-2.121 2.121M5.636 5.636l2.121 2.121" /></svg>
+          <h3 class="font-semibold text-cyan-300 text-xl mb-3">🔹 Come si costruisce resilienza su scala EMEA?</h3>
+          <p class="text-gray-200 leading-relaxed text-lg">La resilienza su larga scala nasce dall'equilibrio tra standardizzazione e adattamento locale. Servono processi comuni, competenze distribuite e una governance centrale capace di gestire complessità, rischio e continuità operativa in contesti diversi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMER FOCUS (verde) -->
+  <section id="customer" class="py-16 px-6 bg-gradient-to-br from-green-950 via-emerald-900 to-green-950">
+    <div class="max-w-4xl mx-auto text-center">
+      <svg class="w-12 h-12 text-green-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5">
+        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none" />
+        <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5" fill="none" />
+        <circle cx="12" cy="12" r="1" fill="currentColor" />
+      </svg>
+      <h2 class="text-4xl font-bold mb-6 text-green-300">Customer Focus</h2>
+      <p class="text-gray-200 leading-relaxed text-lg">La qualità tecnica da sola non garantisce il successo di un progetto. Il risultato reale si misura nella soddisfazione del cliente, che nasce dall'allineamento tra obiettivi, aspettative e risultati concreti.</p>
+      <p class="text-gray-200 leading-relaxed mt-5 text-lg">Ogni progetto viene sviluppato come un percorso condiviso: definizione chiara dei target, esecuzione rigorosa e verifica continua dei risultati. L'obiettivo non è solo consegnare un'infrastruttura funzionante, ma costruire una soluzione che risponda esattamente alle esigenze operative del cliente, garantendo continuità, affidabilità e valore nel tempo.</p>
+      <p class="text-gray-200 leading-relaxed mt-5 font-light italic text-xl">“Il lavoro ben svolto si completa solo quando il risultato tecnico coincide con il successo del cliente.”</p>
+    </div>
+  </section>
+
+  <!-- DELIVERY & LOGISTICS (blu) -->
+  <section id="delivery" class="py-16 px-6 bg-gradient-to-br from-blue-950 via-indigo-900 to-blue-950">
+    <div class="max-w-4xl mx-auto text-center">
+      <svg class="w-12 h-12 text-indigo-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.22-1.113-.616-1.53a2.25 2.25 0 00-1.537-.637H5.25a2.25 2.25 0 00-1.537.637c-.396.417-.616.962-.616 1.53v.958m13.5 0H3.75" /></svg>
+      <h2 class="text-4xl font-bold mb-6 text-indigo-300">Delivery & Logistics</h2>
+      <p class="text-gray-200 leading-relaxed text-lg">Nei progetti di infrastrutture per Data Center, il tempo è una variabile critica tanto quanto la tecnologia. Il rispetto delle milestone richiede pianificazione logistica precisa, coordinamento tra fornitori e controllo continuo dell'avanzamento.</p>
+      <p class="text-gray-200 leading-relaxed mt-5 text-lg">La gestione efficace della supply chain, delle attività di cantiere e delle dipendenze tecniche consente di mantenere il progetto allineato ai tempi previsti, anche in contesti complessi e multi-paese. Oltre <strong>200 progetti</strong> completati con successo.</p>
+    </div>
+  </section>
+
+  <!-- COMMISSIONING (verde) -->
+  <section id="commissioning" class="py-16 px-6 bg-gradient-to-br from-green-950 via-emerald-900 to-green-950">
+    <div class="max-w-4xl mx-auto text-center">
+      <svg class="w-12 h-12 text-green-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.746 3.746 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" /></svg>
+      <h2 class="text-4xl font-bold mb-6 text-green-300">Commissioning & Pre‑Commissioning</h2>
+      <p class="text-gray-200 leading-relaxed text-lg">Le fasi di pre-commissioning e commissioning sono determinanti per validare ogni funzione dell’infrastruttura. Non sono attività finali, ma momenti strutturati di verifica che trasformano il progetto in un sistema affidabile e operativo.</p>
+      <p class="text-gray-200 leading-relaxed mt-5 text-lg">Richiedono pianificazione dettagliata, sequenze di test definite e coordinamento tra più società coinvolte. Procedure chiare, responsabilità assegnate e controllo dei tempi consentono di eseguire le prove senza impattare le milestone.</p>
+    </div>
+  </section>
+
+  <!-- TIMELINE (blu) - modificata: "Application Center Manager" -->
+  <section id="timeline" class="py-20 px-6 bg-gradient-to-br from-blue-950 via-indigo-900 to-blue-950">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <svg class="w-12 h-12 text-blue-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" /></svg>
+        <h2 class="text-4xl font-bold text-white">Percorso di eccellenza</h2>
+      </div>
+      <div class="flex flex-col md:flex-row justify-between gap-6 text-center">
+        <div class="bg-black/40 p-6 rounded-2xl border-l-4 border-blue-500 flex-1 backdrop-blur-sm"><span class="text-3xl font-black text-blue-400">1985</span><p class="mt-2 font-semibold text-lg">Inizio nel settore elettrico</p><p class="text-base text-gray-300">Prime esperienze su impianti industriali</p></div>
+        <div class="bg-black/40 p-6 rounded-2xl border-l-4 border-indigo-500 flex-1 backdrop-blur-sm"><span class="text-3xl font-black text-indigo-400">1995</span><p class="mt-2 font-semibold text-lg">Specializzazione UPS</p><p class="text-base text-gray-300">Grandi potenze e continuità operativa</p></div>
+        <div class="bg-black/40 p-6 rounded-2xl border-l-4 border-cyan-500 flex-1 backdrop-blur-sm"><span class="text-3xl font-black text-cyan-400">2005</span><p class="mt-2 font-semibold text-lg">Application Center Manager</p><p class="text-base text-gray-300">Gestione service, >30M$ fatturato</p></div>
+        <div class="bg-black/40 p-6 rounded-2xl border-l-4 border-blue-300 flex-1 backdrop-blur-sm"><span class="text-3xl font-black text-blue-300">2015→Oggi</span><p class="mt-2 font-semibold text-lg">Consulenza & Innovazione</p><p class="text-base text-gray-300">Memorie AEEI, modelli predittivi</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICAZIONI (verde) -->
+  <section id="certificazioni" class="py-16 px-6 bg-gradient-to-br from-green-950 via-emerald-900 to-green-950">
+    <div class="max-w-4xl mx-auto text-center">
+      <svg class="w-12 h-12 text-green-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M15 12.75L16.5 15 18 9.75M12 21c-1.5 0-3-.75-4.5-1.5-1.5.75-3 1.5-4.5 1.5-1.5 0-3-.75-4.5-1.5v-15c1.5.75 3 1.5 4.5 1.5s3-.75 4.5-1.5c1.5.75 3 1.5 4.5 1.5s3-.75 4.5-1.5v15c-1.5.75-3 1.5-4.5 1.5z" /></svg>
+      <h2 class="text-4xl font-bold mb-8 text-green-300">Certificazioni & Formazione</h2>
+      <div class="flex flex-wrap justify-center gap-5">
+        <div class="bg-black/40 p-4 rounded-xl backdrop-blur-sm text-lg w-full md:w-[calc(50%-1rem)]">📘 Diploma di Maturità in Elettrotecnica ed Elettronica</div>
+        <div class="bg-black/40 p-4 rounded-xl backdrop-blur-sm text-lg w-full md:w-[calc(50%-1rem)]">⚛️ 2 anni di Corso di Fisica – Università Statale di Milano</div>
+        <div class="bg-black/40 p-4 rounded-xl backdrop-blur-sm text-lg w-full md:w-[calc(50%-1rem)]">📘 ITIL v4 Foundation – Project Management Professional (PMP)</div>
+        <div class="bg-black/40 p-4 rounded-xl backdrop-blur-sm text-lg w-full md:w-[calc(50%-1rem)]">⚡ Schneider Electric – Advanced UPS & Power Quality</div>
+        <div class="bg-black/40 p-4 rounded-xl backdrop-blur-sm text-lg w-full md:w-[calc(50%-1rem)]">🔧 Commissioning & Start-up certificato (Data Center Ready)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIANZA (blu) -->
+  <section id="testimonial" class="py-16 px-6 bg-gradient-to-br from-blue-950 via-indigo-900 to-blue-950">
+    <div class="max-w-3xl mx-auto text-center italic">
+      <svg class="w-12 h-12 text-blue-400 mx-auto mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+      <p class="text-gray-200 text-xl leading-relaxed">“Collaborare con Maurizio ha portato una riduzione del 40% dei downtime critici. La sua capacità di anticipare i problemi e progettare ridondanze intelligenti è semplicemente fuori standard. Un consulente che non vende fumo, ma risultati misurabili.”</p>
+      <p class="mt-6 font-semibold text-cyan-300 text-lg">— CTO, Global Data Center Provider (EMEA)</p>
+    </div>
+  </section>
+
+  <!-- FOOTER (verde) -->
+  <footer id="contatti" class="text-center py-12 px-6 bg-gradient-to-br from-green-950 via-emerald-900 to-green-950 border-t border-green-500/30">
+    <div class="flex justify-center gap-6 mb-4">
+      <svg class="w-6 h-6 text-green-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+      <svg class="w-6 h-6 text-green-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 1.5 1.2 2.25 2.25 2.25s2.25-.75 2.25-2.25-1.2-2.25-2.25-2.25-2.25.75-2.25 2.25zm0 0v12m18-12c0 1.5-1.2 2.25-2.25 2.25s-2.25-.75-2.25-2.25 1.2-2.25 2.25-2.25 2.25.75 2.25 2.25zm0 0v12" /></svg>
+      <svg class="w-6 h-6 text-green-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+    </div>
+    <p class="text-gray-200 text-lg">📧 maurizio.delcarro@example.com  |  <a href="#" class="text-green-300 hover:underline">LinkedIn</a>  |  📞 +39 123 456 7890</p>
+    <p class="text-base mt-4 opacity-70 text-gray-300">I tuoi dati sono protetti con la stessa cura che dedico a un Data Center.</p>
+    <p class="text-sm mt-6 text-gray-400">© 2025 Maurizio Delcarro – Infrastrutture critiche, resilienza operativa.</p>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); }); }, { threshold: 0.1 });
+    document.querySelectorAll('.bg-black\\/40, .grid, .max-w-4xl, .max-w-7xl > div, .flex-wrap > div').forEach(el => { if(!el.classList.contains('no-reveal')) { el.classList.add('reveal'); observer.observe(el); } });
+    window.addEventListener('load', () => { document.querySelectorAll('.reveal').forEach(el => { if(el.getBoundingClientRect().top < window.innerHeight) el.classList.add('visible'); }); });
+  </script>
+</body>
+</html>
